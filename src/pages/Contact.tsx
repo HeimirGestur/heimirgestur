@@ -44,6 +44,15 @@ const Contact = () => {
             </p>
           </header>
 
+          <div className="mb-10">
+            <img
+              src="https://res.cloudinary.com/dltrwdadi/image/upload/v1786643952/IMG_3829_2_syvpds.jpg"
+              alt="Heimir Gestur Valdimarsson"
+              className="w-40 h-auto object-cover grayscale"
+              loading="lazy"
+            />
+          </div>
+
           <Section label="Profile">
             <div className="space-y-3">
               {bioParagraphs.map((paragraph) => (
