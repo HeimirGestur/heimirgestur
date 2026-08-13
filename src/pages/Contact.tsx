@@ -35,23 +35,22 @@ const Contact = () => {
     <Layout>
       <div className="min-h-screen px-6 md:px-12 pt-16 pb-24 font-sans">
         <div className="max-w-xl mx-auto">
-          <header className="mb-10">
-            <h1 className="text-xs font-medium text-foreground mb-1">
-              {contact?.representation_title || "Heimir Gestur Valdimarsson"}
-            </h1>
-            <p className="text-[11px] text-muted-foreground">
-              Cinematographer · Photographer · Musician
-            </p>
-          </header>
-
-          <div className="mb-10">
+          <header className="mb-12 flex items-start gap-6 md:gap-8">
             <img
               src="https://res.cloudinary.com/dltrwdadi/image/upload/v1786643952/IMG_3829_2_syvpds.jpg"
               alt="Heimir Gestur Valdimarsson"
-              className="w-40 h-auto object-cover grayscale"
+              className="w-36 h-44 md:w-48 md:h-56 object-cover grayscale shrink-0"
               loading="lazy"
             />
-          </div>
+            <div className="pt-1">
+              <h1 className="text-sm font-medium text-foreground mb-2">
+                {contact?.representation_title || "Heimir Gestur Valdimarsson"}
+              </h1>
+              <p className="text-[11px] text-muted-foreground leading-relaxed">
+                Cinematographer · Photographer · Musician
+              </p>
+            </div>
+          </header>
 
           <Section label="Profile">
             <div className="space-y-3">
