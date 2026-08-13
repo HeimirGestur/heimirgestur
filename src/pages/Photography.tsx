@@ -27,6 +27,15 @@ const photos = [
   "https://res.cloudinary.com/dltrwdadi/image/upload/v1782385313/18350011small_q1xyv2.jpg",
   "https://res.cloudinary.com/dltrwdadi/image/upload/v1782385313/18360007small_m0bify.jpg",
   "https://res.cloudinary.com/dltrwdadi/image/upload/v1782385313/18360006small_ehsjny.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786624316/000054520010_oodhyg.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786624287/000054530008_ucuko0.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786624256/DSCF0018_sd9nvo.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786624115/DSCF0006_uxgrms.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786624061/DSCF0004_us5ldt.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786623736/DSCF0009_vtnogq.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786623654/DSCF0006-4_gydnuk.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786623619/DSCF0004-edit_dcbd8v.jpg",
+  "https://res.cloudinary.com/dltrwdadi/image/upload/v1786623600/DSCF0012-edit_pjlqth.jpg",
 ];
 
 const Photography = () => {
