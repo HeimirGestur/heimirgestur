@@ -42,6 +42,9 @@ const Contact = () => {
             <p className="text-[11px] text-muted-foreground">
               Cinematographer · Photographer · Musician
             </p>
+            <p className="mt-1 text-[11px] text-muted-foreground">
+              Represented by Lomomgmt
+            </p>
           </header>
 
           <Section label="Profile">
