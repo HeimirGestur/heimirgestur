@@ -43,7 +43,15 @@ const Contact = () => {
               Cinematographer · Photographer · Musician
             </p>
             <p className="mt-1 text-[11px] text-muted-foreground">
-              Represented by Lomomgmt
+              Represented by{" "}
+              <a
+                href="https://lomomgmt.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-muted-foreground/40 underline-offset-2 hover:text-foreground hover:decoration-foreground/60 transition-colors"
+              >
+                Lomomgmt
+              </a>
             </p>
           </header>
 
