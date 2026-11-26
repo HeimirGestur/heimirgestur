@@ -35,6 +35,7 @@ const vimeoThumbs = {
   flood: "https://i.vimeocdn.com/video/2030641626-483b23a90de7273c48b41f9f08df79c0f8946e5d224e3fa132f11518edac848f-d_295x166?region=us",
   cccc: "https://i.vimeocdn.com/video/2030704489-75a08d8600bdfcf8b047d63ab8c5ef249a46b8580916a4cd13dcb421717bc3fb-d_295x166?region=us",
   ganadaGoose: "https://i.vimeocdn.com/video/2151708232-e854e0181177f893d17743a85a1691be33e981cd98e4b988b8434a3f9ef39424-d_295x166?region=us",
+  passage: "https://vumbnail.com/1213379584.jpg",
 };
 
 // Bunny Stream GUIDs
@@ -57,6 +58,7 @@ const G = {
 const fallbackThumbs = [film1, film2, film3, film4, film5, film6];
 
 export const selectedVideos: Video[] = [
+  { id: "s-passage", title: "Passage", thumbnail: vimeoThumbs.passage, videoUrl: "https://player.vimeo.com/video/1213379584", isIframe: true, category: "selected" },
   { id: "6", title: "The Bride Director. Hjördís Jóhannsdóttir", thumbnail: thumb(G.bride), videoUrl: "https://res.cloudinary.com/dltrwdadi/video/upload/v1777896270/The%20Bride.mp4", category: "selected" },
   { id: "s-shack", title: "The Shack Director. Sigurður Möller Sívertsen", thumbnail: thumb(G.shack), videoUrl: hls(G.shack), category: "selected" },
   { id: "s-ganada-goose", title: "Ganada Goose", thumbnail: vimeoThumbs.ganadaGoose, videoUrl: "https://player.vimeo.com/video/1187650012", isIframe: true, category: "selected" },
@@ -67,6 +69,7 @@ export const selectedVideos: Video[] = [
 ];
 
 export const filmVideos: Video[] = [
+  { id: "f-passage", title: "Passage", thumbnail: vimeoThumbs.passage, videoUrl: "https://player.vimeo.com/video/1213379584", isIframe: true, category: "films" },
   { id: "f6", title: "The Bride Director. Hjördís Jóhannsdóttir", thumbnail: thumb(G.bride), videoUrl: "https://res.cloudinary.com/dltrwdadi/video/upload/v1777896270/The%20Bride.mp4", startTime: 4, category: "films" },
   { id: "f7", title: "The Shack Director. Sigurður Möller Sívertsen", thumbnail: thumb(G.shack), videoUrl: hls(G.shack), startTime: 31, category: "films" },
   { id: "f2", title: "Grace Director. Sigurður Möller Sívertsen", thumbnail: thumb(G.grace), videoUrl: hls(G.grace), category: "films" },
